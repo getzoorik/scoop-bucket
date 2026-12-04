@@ -1,16 +1,16 @@
 {
-    "version": "0.8.0",
+    "version": "0.8.1",
     "description": "Connect a Kubernetes cluster to Zoorik",
     "homepage": "https://zoorik.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getzoorik/zoorikctl/releases/download/v0.8.0/zoorikctl_v0.8.0_windows_amd64.zip",
-            "hash": "1dd78c7da8be887e74cb432c1303ad3b18833d1789636bb208180476e9cb113e"
+            "url": "https://github.com/getzoorik/zoorikctl/releases/download/v0.8.1/zoorikctl_v0.8.1_windows_amd64.zip",
+            "hash": "da6aec748dc577839a54e17c01813bd36f8a940e6677568d73b935afe9d6c3b8"
         },
         "arm64": {
-            "url": "https://github.com/getzoorik/zoorikctl/releases/download/v0.8.0/zoorikctl_v0.8.0_windows_arm64.zip",
-            "hash": "d80c7cebabb225769a97a659f50fd85b0bb15170fac9481caacea4d46c67a4b6"
+            "url": "https://github.com/getzoorik/zoorikctl/releases/download/v0.8.1/zoorikctl_v0.8.1_windows_arm64.zip",
+            "hash": "83680643f6cd928c97b19081aeb431e2d102815d8e131aabd8bfff4a056be79a"
         }
     },
     "bin": "zoorikctl.exe"
